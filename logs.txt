@@ -1,0 +1,29 @@
+   ▲ Next.js 15.3.9 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.229.101:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ⚠ Invalid next.config.ts options detected: 
+ ⚠     Unrecognized key(s) in object: 'root' at "turbopack"
+ ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+ ✓ Compiled middleware in 499ms
+ ✓ Ready in 2.7s
+ ○ Compiling / ...
+ ✓ Compiled / in 8.6s
+ GET / 200 in 136ms
+ GET / 200 in 406ms
+ GET / 200 in 265ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 1049ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 1455ms
+ GET / 200 in 146ms
+ GET / 200 in 320ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 349ms
+ GET / 200 in 194ms
+ ○ Compiling /api/chat ...
+ ✓ Compiled /api/chat in 1510ms
+ANTHROPIC_API_KEY is not set (or is still the placeholder). Using the mock provider — responses will be canned. Set a real key in .env to generate components with Claude.
+ POST /api/chat 200 in 13621ms
+ GET / 200 in 300ms
+ GET / 200 in 175ms
